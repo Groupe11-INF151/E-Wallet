@@ -1,2 +1,2 @@
-public class exchange_rate {
+public class Wallet {
 }
