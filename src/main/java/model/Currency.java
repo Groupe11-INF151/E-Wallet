@@ -5,6 +5,6 @@ public enum Currency {
     XAF, USD, EUR, NGN;
 
     public int getDecimales() {
-        throw new UnsupportedOperationException("A faire"); // TODO
+        return this == XAF ? 0 : 2;
     }
 }
