@@ -17,7 +17,6 @@ public class CurrencyConverter {
             throw new IllegalArgumentException("Montant invalide");
         }
         BigDecimal taux = source == cible ? BigDecimal.ONE : tauxService.getTaux(source, cible);
-        // TODO : use cible.getDecimales() once Currency is merged
         int decimales = cible.getDecimales();
         return montant.multiply(taux).setScale(decimales, RoundingMode.HALF_UP);
     }
